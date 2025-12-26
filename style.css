@@ -1,0 +1,148 @@
+ body {
+  background-color: rgb(40, 102, 143) ;
+  background-image: url("C:\Users\user\OneDrive\Desktop\fornt\screenshot.png")
+}
+  h1{
+  text-shadow:0px 5px gray;
+  text-shadow: 0px 6px rebeccapurple;
+   cursor:  pointer;
+   cursor: move;
+cursor: not-allowed;
+cursor: text; 
+ cursor: wait;
+display: inline; 
+ 
+  }
+  span{
+    display: block;
+  }
+h1{
+margin: 100px;color: rgb(52, 3, 79);
+border: 10px solid bisque;
+padding: 100px;color: blue;
+
+}
+  
+  h1{
+    text-align: center;
+  }
+  
+
+   body {
+  background: linear-gradient(to right, red, blue);
+  background: linear-gradient(to right, red, blue);
+    
+}
+  
+  / p{
+
+    text-align: center;
+    font-size: larger;
+    font: size 50px;
+  }
+
+  h1{
+text-align: center;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; 
+
+  } 
+  form{
+    text-align: center;
+  } 
+  .services{
+    background: white;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  .products{
+display: flex;
+gap: 20px;
+justify-content: center;
+flex-wrap: wrap;
+  }
+  #products {
+  padding: 20px;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+.product {
+  display: inline-block;
+  width: 200px;
+  margin: 15px;
+  padding: 10px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.product img {
+  width: 100%;
+  border-radius: 10px;
+}
+#repair {
+  padding: 20px;
+  background: #fff;
+}
+
+#repair h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+#repair ul {
+  max-width: 400px;
+  margin: auto;
+  list-style: none;
+  padding: 0;
+}
+
+#repair li {
+  background: #0d6efd;
+  color: white;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  text-align: center;
+}
+#reviews {
+  background: #f1f1f1;
+  padding: 30px;
+  text-align: center;
+}
+
+#reviews h2 {
+  margin-bottom: 20px;
+}
+
+.review {
+  background: white;
+  padding: 15px;
+  margin: 10px auto;
+  width: 80%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.review h3 {
+  margin: 8px 0;
+}
+.review p {
+  margin: 5px 0;
+}
+<section id="location">
+  <h2>📍 موقع المحل</h2>
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3456.123456789012!2d30.846123!3d29.350123!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x145842f5da5f6789%3A0xabcdef1234567890!2sTamiya%2C%20Faiyum%20Governorate%2C%20Egypt!5e0!3m2!1sar!2seg!4v1712345678901!5m2!1sar!2seg"
+    width="100%"
+    height="300"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+
+ 
